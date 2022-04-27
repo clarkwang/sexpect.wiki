@@ -1,0 +1,1 @@
+* Sub-command `send` can send at most 1024 chars. To send more data, use multiple `send` commands.
